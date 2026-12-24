@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>出発アラーム — 予定の5分前に、音量0でも鳴る</title>
-<meta name="description" content="Googleカレンダーの予定開始5分前に、アラーム音量0でも徐々に最大音量で鳴るAndroidアプリ。">
+<title>出発アラーム — 出発時刻を逆算して、音量0でも鳴る</title>
+<meta name="description" content="カレンダーの予定と家からの移動時間で出発時刻を逆算し、アラーム音量0でも徐々に最大音量で鳴るAndroidアプリ。">
 <meta property="og:title" content="出発アラーム">
-<meta property="og:description" content="予定の5分前に、音量0でも鳴る。最初は振動だけ、60秒かけて最大音量へ。">
+<meta property="og:description" content="出発時刻を逆算して、音量0でも鳴る。最初は振動だけ、60秒かけて最大音量へ。">
 <meta property="og:image" content="logo.png">
 <style>
   * { box-sizing: border-box; margin: 0; }
@@ -41,10 +41,11 @@
 <div class="wrap">
   <img class="logo" src="logo.png" alt="出発アラームのロゴ">
   <h1>出発アラーム</h1>
-  <p class="tag">予定の5分前に、音量0でも鳴る</p>
+  <p class="tag">出発時刻を逆算して、音量0でも鳴る</p>
   <p class="lead">
     アラーム音量が0になっていても気づかず寝過ごす、をなくすAndroidアプリ。
-    カレンダーの予定を自動で読んで、開始5分前に鳴らします。
+    カレンダーの予定を自動で読み、家からの移動時間で出発時刻を逆算して、
+    出発10分前・5分前・出発時刻に鳴らします。
     最初は振動だけ、60秒かけて徐々に最大音量まで上がります。
   </p>
   <a class="dl" href="departure-alarm.apk" download>
@@ -60,7 +61,8 @@
       <li>上のボタンからAPKをダウンロード</li>
       <li>ダウンロードしたファイルをタップしてインストール</li>
       <li>アプリを開いて、通知・正確なアラーム・カレンダーの許可を出す</li>
-      <li>あとは自動。今後7日間の予定に開始5分前のアラームが付きます</li>
+      <li>「家と出発の設定」で自宅の最寄り駅と移動手段を設定する（住所は不要）</li>
+      <li>あとは自動。今後7日間の予定に出発アラームが付きます</li>
     </ol>
   </div>
 
@@ -70,6 +72,9 @@
       <li>アラーム音量0でも、鳴る瞬間に最大へ上げて鳴らす</li>
       <li>最初10秒は振動のみ、60秒で最大音量まで徐々に上げる</li>
       <li>音量ボタンでは小さくできない。止めたら元の音量に戻る</li>
+      <li>最寄り駅と場所から移動時間を推測し、出発時刻を逆算する</li>
+      <li>場所／タイトルごとに移動時間を覚えられる（0分はオンライン扱い）</li>
+      <li>その日最初の外出予定には、準備時間分の起床アラームも付く</li>
       <li>予定の変更・削除にアラームが自動で追従する</li>
       <li>複数アラームの同時登録、スヌーズ3分</li>
     </ul>
