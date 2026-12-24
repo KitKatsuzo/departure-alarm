@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>出発アラーム — 予定の5分前に、音量0でも鳴る</title>
+<meta name="description" content="Googleカレンダーの予定開始5分前に、アラーム音量0でも徐々に最大音量で鳴るAndroidアプリ。">
+<meta property="og:title" content="出発アラーム">
+<meta property="og:description" content="予定の5分前に、音量0でも鳴る。最初は振動だけ、60秒かけて最大音量へ。">
+<meta property="og:image" content="logo.png">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: linear-gradient(180deg, #101828, #1e2a42);
+    color: #f2f5fa; min-height: 100vh; padding: 40px 20px 64px;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; text-align: center; }
+  .logo { width: 128px; height: 128px; border-radius: 28px; }
+  h1 { font-size: 40px; margin: 20px 0 8px; letter-spacing: .02em; }
+  .tag { color: #ffb020; font-size: 18px; font-weight: 700; }
+  .lead { color: #c3cddd; line-height: 1.8; margin: 20px 0 28px; font-size: 16px; }
+  .dl {
+    display: block; background: #ffb020; color: #101828; text-decoration: none;
+    font-size: 20px; font-weight: 800; padding: 18px; border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(255,176,32,.35);
+  }
+  .dl small { display: block; font-size: 13px; font-weight: 600; margin-top: 4px; opacity: .75; }
+  .note { color: #8fa1ba; font-size: 13px; margin-top: 12px; line-height: 1.7; }
+  .card {
+    background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1);
+    border-radius: 20px; padding: 22px; margin-top: 28px; text-align: left;
+  }
+  .card h2 { font-size: 18px; margin-bottom: 14px; }
+  .card ol, .card ul { padding-left: 22px; line-height: 2; color: #dbe4f0; font-size: 15px; }
+  .preview { width: 100%; border-radius: 20px; margin-top: 28px; }
+  footer { color: #71829c; font-size: 12px; margin-top: 36px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="logo" src="logo.png" alt="出発アラームのロゴ">
+  <h1>出発アラーム</h1>
+  <p class="tag">予定の5分前に、音量0でも鳴る</p>
+  <p class="lead">
+    アラーム音量が0になっていても気づかず寝過ごす、をなくすAndroidアプリ。
+    カレンダーの予定を自動で読んで、開始5分前に鳴らします。
+    最初は振動だけ、60秒かけて徐々に最大音量まで上がります。
+  </p>
+  <a class="dl" href="departure-alarm.apk" download>
+    Android版をダウンロード
+    <small>APK・約2.1MB・無料</small>
+  </a>
+  <p class="note">Playストア外の配布です。インストール時に「この提供元のアプリを許可」と<br>
+  Playプロテクトの確認が出ます（「詳細」→「インストール」）。</p>
+
+  <div class="card">
+    <h2>入れ方</h2>
+    <ol>
+      <li>上のボタンからAPKをダウンロード</li>
+      <li>ダウンロードしたファイルをタップしてインストール</li>
+      <li>アプリを開いて、通知・正確なアラーム・カレンダーの許可を出す</li>
+      <li>あとは自動。今後7日間の予定に開始5分前のアラームが付きます</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>できること</h2>
+    <ul>
+      <li>アラーム音量0でも、鳴る瞬間に最大へ上げて鳴らす</li>
+      <li>最初10秒は振動のみ、60秒で最大音量まで徐々に上げる</li>
+      <li>音量ボタンでは小さくできない。止めたら元の音量に戻る</li>
+      <li>予定の変更・削除にアラームが自動で追従する</li>
+      <li>複数アラームの同時登録、スヌーズ3分</li>
+    </ul>
+  </div>
+
+  <img class="preview" src="preview.png" alt="アプリ画面のプレビュー">
+
+  <footer>
+    Android専用（iPhoneでは使えません）。機種によっては電池節約設定で止められる場合があります。<br>
+    カレンダーの予定は端末内だけで読み取り、外部に送信しません。
+  </footer>
+</div>
+</body>
+</html>
